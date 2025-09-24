@@ -1,0 +1,4 @@
+#cis-form { margin:20px 0; }
+#cis-form input { padding:8px; margin-right:5px; }
+#cis-form button { padding:8px 15px; background:#2271b1; color:#fff; border:none; cursor:pointer; }
+#cis-form button:hover { background:#135e96; }
